@@ -23,3 +23,12 @@ _`sum`, `count`, `average`_.
 
 # Setting Parameters
 Setting a parameter is as simple as ``property=value`` ie: ``timezone=UTC`` would append ``&timezone=UTC`` to final querying URL.
+
+# Exporting results
+Exporting json results is achieved using the `.export` directive.
+
+Example usage `.export=filename.json >> ...`
+
+`.export=results.json >> count pageview(<project_id>) event_collection=pageview timezone=UTC timeframe=this_100_days if keen.id>0 | path<>'//'`
+
+Whatever is returned will be written to "results.json".
