@@ -39,4 +39,4 @@ Whatever is returned will be written to "results.json".
 
 ---
 
-Read about [filters](https://github.com/UberSnip/keenio-cpp-sdk/wiki/Filters).
+Read about [filters](https://github.com/UberSnip/keenio-cpp-sdk/wiki/keenQL::Filters).
