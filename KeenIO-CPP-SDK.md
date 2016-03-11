@@ -38,11 +38,15 @@ Additionally, you can reset the keys at any time.
 
 
 ## Adding query params
+
+We use `void kCLIENT->kHTTP->addParam(string head, string content);` to set url parameters. Simply put, it will append the parameter to a URL which is used to extract KeenIO's data.
 	
 	kCLIENT->kHTTP.addParam("api_key", kHTTP._masterKey);
 	kCLIENT->kHTTP.addParam("timeframe", "this_14_days");
 
-	//QUERY URL:: https://api.keen.io/3.0/projects/<project_id>/queries/count?api_key=mykey&timeframe=this_14_days
+Would generate the following URL
+
+	[https://api.keen.io/3.0/projects/<project_id>/queries/count?api_key=mykey&timeframe=this_14_days](http://ubersnip.net/)
 
 ========================================================================
     Complete example
