@@ -3,7 +3,7 @@ Welcome to the keenio-cpp-sdk : keenQL wiki!
 The objective of this community project is to build a complete sql-like query language tailored to BigData and Analytics processing and manipulation.
 
 # Supported queries:
-_`sum`, `count`, `average`_.
+_`sum`, `count`, `average`_, `extraction`_.
 
 
 # Syntax for KeenIO 
