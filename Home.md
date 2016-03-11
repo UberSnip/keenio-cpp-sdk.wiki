@@ -2,6 +2,8 @@ Welcome to the keenio-cpp-sdk : keenQL wiki!
 
 The objective of this community project is to build a complete sql-like query language tailored to BigData and Analytics processing and manipulation.
 
+Using the [KeenIO C++ SDK](https://github.com/UberSnip/keenio-cpp-sdk/wiki/KeenIOSDK)
+
 # Supported queries:
 _`sum`, `count`, `average`_, `extraction`_.
 
@@ -32,3 +34,9 @@ Example usage `.export=filename.json >> ...`
 `.export=results.json >> count pageview(<project_id>) event_collection=pageview timezone=UTC timeframe=this_100_days if keen.id>0 | path<>'//'`
 
 Whatever is returned will be written to "results.json".
+
+
+
+---
+
+Read about [filters](https://github.com/UberSnip/keenio-cpp-sdk/wiki/Filters).
