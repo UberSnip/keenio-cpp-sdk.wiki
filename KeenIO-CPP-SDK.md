@@ -44,9 +44,7 @@ We use `void kCLIENT->kHTTP->addParam(string head, string content);` to set url 
 	kCLIENT->kHTTP.addParam("api_key", kHTTP._masterKey);
 	kCLIENT->kHTTP.addParam("timeframe", "this_14_days");
 
-Would generate the following URL
-
-	[https://api.keen.io/3.0/projects/<project_id>/queries/count?api_key=mykey&timeframe=this_14_days](http://ubersnip.net/)
+Would generate the following URL: [https://api.keen.io/3.0/projects/<project_id>/queries/count?api_key=mykey&timeframe=this_14_days](http://ubersnip.net/)
 
 ========================================================================
     Complete example
