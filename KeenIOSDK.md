@@ -20,6 +20,8 @@
 	
 	kHTTP.addHeader("User-Agent", "Carrots/KeenIO HTTP-1.0");
 
+	kHTTP.addDefHeaders(); // Adds default HTTP headers required for a response.
+
 
 ## Adding query params
 	
