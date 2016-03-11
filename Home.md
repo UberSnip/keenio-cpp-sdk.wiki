@@ -5,7 +5,7 @@ The objective of this community project is to build a complete sql-like query la
 Using the [KeenIO C++ SDK](https://github.com/UberSnip/keenio-cpp-sdk/wiki/KeenIOSDK)
 
 # Supported queries:
-_`sum`, `count`, `average`_, `extraction`_.
+_`sum`, `count`, `average`_, `extraction`_ .
 
 
 # Syntax for KeenIO 
