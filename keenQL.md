@@ -2,7 +2,7 @@ Welcome to the keenio-cpp-sdk : keenQL wiki!
 
 The objective of this community project is to build a complete sql-like query language tailored to BigData and Analytics processing and manipulation.
 
-Using the [KeenIO C++ SDK](https://github.com/UberSnip/keenio-cpp-sdk/wiki/KeenIOSDK)
+Using the [KeenIO C++ SDK](https://github.com/UberSnip/keenio-cpp-sdk/wiki/KeenIO-CPP-SDK)
 
 # Supported queries:
 _`sum`, `count`, `average`_, `extraction`_ .
