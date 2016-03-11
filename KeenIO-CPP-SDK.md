@@ -4,9 +4,10 @@
 
 ## KEENIO_HTTP::reqURL : Request url
 
-## Setting Keys;
+## Setting keys;
 
 	KEENIO_CLIENT kCLIENT; //KEENIO CLIENT -- Required / Base
+
 
 There are two ways to set your keys. The easiest, and most recommended way is to simply browse the class KEENIO_HTTP, and set the keys respectively
 
@@ -25,6 +26,11 @@ Additionally, you can reset the keys at any time.
 	
 	kCLIENT->kHTTP->writeKey("<write_key>");
 
+## Getting keys;
+
+	kCLIENT->kHTTP._masterKey //master key
+	kCLIENT->kHTTP._writeKey //write key
+	kCLIENT->kHTTP._readrKey //read key
 
 ## Adding headers
 	
