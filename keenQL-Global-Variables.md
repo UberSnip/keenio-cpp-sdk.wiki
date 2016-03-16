@@ -7,7 +7,7 @@ Example Usage:
 
 `// vars.keenio file`
 
-`${PROJECT_ID}=12345`
+`{$PROJECT_ID}=12345`
 
 
 ``//In query``
