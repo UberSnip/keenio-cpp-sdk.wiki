@@ -4,6 +4,10 @@
 
 ## KEENIO_HTTP::reqURL : Request url
 
+## Setting HTTP_METHOD : GET, POST
+
+	kCLIENT->method(KEENIO_HTTP_GET); //Required
+
 ## Setting keys;
 
 	KEENIO_CLIENT kCLIENT; //KEENIO CLIENT -- Required / Base
