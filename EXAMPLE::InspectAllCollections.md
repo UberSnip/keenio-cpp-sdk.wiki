@@ -1,4 +1,4 @@
-## [Example - Inspect a single project](https://keen.io/docs/api/#inspect-a-single-project)
+## [Example - Inspect all collections](https://keen.io/docs/api/#inspect-all-collections)
 
 	#pragma once
 
