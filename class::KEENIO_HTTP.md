@@ -7,7 +7,7 @@
 	string _masterKey = "<key>";
 
 	//PUBLIC VARIABLES
-	string bodyRequest; // RESPONSE STRING IS STORED HERE
+	string bodyRequest; // REQUEST URL STRING IS STORED HERE
 	string reqURL; // REQUEST URL or API URL
 
 	map<string, string> _headers; // Stores headers
