@@ -2,9 +2,9 @@
 
 #### Variables
 	//PRIVATE VARIABLES
-	string _writeKey = "<key>";
-	string _readKey = "<key>";
-	string _masterKey = "<key>";
+	string _writeKey = "<key>"; // MANDATORY!
+	string _readKey = "<key>"; // MANDATORY!
+	string _masterKey = "<key>"; // MANDATORY!
 
 	//PUBLIC VARIABLES
 	string bodyRequest; // REQUEST URL STRING IS STORED HERE
