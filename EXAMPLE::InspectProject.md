@@ -9,7 +9,7 @@
 		KEENIO_CLIENT* kCLIENT = new KEENIO_CLIENT();
 
 		//SET THE REQUEST URL TO PROJECT
-		kCLIENT->kHTTP.reqURL = "https://api.keen.io/3.0/projects/PROJECT_ID/events";
+		kCLIENT->kHTTP.reqURL = "https://api.keen.io/3.0/projects/PROJECT_ID";
 
 		//ADD MINIMAL HTTP HEADERS
 		kCLIENT->kHTTP.addDefHeaders();
