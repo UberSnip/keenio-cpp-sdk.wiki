@@ -1,4 +1,4 @@
-Welcome to the keenio-cpp-sdk : keenQL wiki!
+Welcome to the keenio-cpp-sdk : keentycs wiki!
 
 The objective of this community project is to build a complete sql-like query language tailored to BigData and Analytics processing and manipulation.
 
@@ -41,5 +41,5 @@ Whatever is returned will be written to "results.json".
 
 ---
 
-Read about [filters](https://github.com/UberSnip/keenio-cpp-sdk/wiki/keenQL-Filters).
-Read about [Global Variables](https://github.com/UberSnip/keenio-cpp-sdk/wiki/keenQL-Global-Variables)
+Read about [filters](https://github.com/UberSnip/keenio-cpp-sdk/wiki/keentycs-Filters).
+Read about [Global Variables](https://github.com/UberSnip/keenio-cpp-sdk/wiki/keentycs-Global-Variables)
