@@ -1,6 +1,6 @@
 Welcome to the keenio-cpp-sdk : keentycs wiki!
 
-The objective of this community project is to build a complete sql-like query language tailored to BigData and Analytics processing and manipulation.
+The objective of this community project is to build a complete analytics query language tailored to BigData processing and manipulation.
 
 Using the [KeenIO C++ SDK](https://github.com/UberSnip/keenio-cpp-sdk/wiki/KeenIO-CPP-SDK)
 
