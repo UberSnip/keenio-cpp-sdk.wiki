@@ -43,7 +43,7 @@ The Auth class stores authentication data.
 	property Windows::UI::Xaml::Interop::IBindableObservableVector^ Events 
 
 	//Send Data to KeenIO Project
-	void SentEvent(Platform::String^ collection, Platform::String^ event_name, Platform::String^ event_property)
+	void SendEvent(Platform::String^ collection, Platform::String^ event_name, Platform::String^ event_property)
 
 	//Load Project, it's collections, and their properties
 	void LoadProject()
